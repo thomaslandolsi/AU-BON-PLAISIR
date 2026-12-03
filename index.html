@@ -19,9 +19,9 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Fira+Mono&family=Fira+Sans:wght@400;500&family=Noto+Serif+Display:ital,wght@0,500;0,700;1,400&display=swap">
 <style>
 :root{
-  --canvas:#170E0F;
-  --panel:#241416;
-  --panel-2:#2E1A1C;
+  --canvas:#2B1715;
+  --panel:#3A201C;
+  --panel-2:#472822;
   --slate:#1E2423;
   --chalk:#EDE8DC;
   --paper:#F1E7D7;
@@ -58,7 +58,7 @@ main:focus{outline:none}
 
 /* ---------- environment: candle glow drifting + grain ---------- */
 .env{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;background:var(--canvas)}
-.env::before{content:"";position:absolute;width:95vmax;height:95vmax;left:20%;top:-25%;border-radius:50%;background:radial-gradient(circle,rgba(226,120,70,.06) 0%,rgba(190,50,50,.03) 40%,rgba(190,50,50,0) 66%);animation:glow 80s ease-in-out infinite alternate;animation-delay:-24s}
+.env::before{content:"";position:absolute;width:95vmax;height:95vmax;left:20%;top:-25%;border-radius:50%;background:radial-gradient(circle,rgba(226,120,70,.14) 0%,rgba(190,50,50,.07) 40%,rgba(190,50,50,0) 66%);animation:glow 80s ease-in-out infinite alternate;animation-delay:-24s}
 .env::after{content:"";position:absolute;inset:-50%;opacity:.045;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 @keyframes glow{0%{transform:translate(-20%,0)}50%{transform:translate(12%,26%)}100%{transform:translate(-32%,44%)}}
 
@@ -394,6 +394,12 @@ body.paused *,body.paused *::before,body.paused *::after{animation-play-state:pa
   .reveal .r{opacity:1;transform:none}
   .chalk-line .cover{display:none}
 }
+
+/* ---------- variante claire : sections crème ---------- */
+.sec.light{background:var(--paper);--text-primary:#2B1A17;--text-secondary:#6A5246;--line:rgba(43,26,23,.14);--line-strong:rgba(43,26,23,.38);color:var(--text-primary)}
+.sec.light h2 em,.sec.light .h2 em{color:#9A3B2A}
+.sec.light .btn.ghost{background:transparent}
+.sec.light .btn.ghost:hover{background:rgba(43,26,23,.06)}
 </style>
 </head>
 <body>
@@ -602,7 +608,7 @@ body.paused *,body.paused *::before,body.paused *::after{animation-play-state:pa
   </section>
 
   <!-- 5. people -->
-  <section class="sec people" id="people" aria-labelledby="people-h">
+  <section class="sec people light" id="people" aria-labelledby="people-h">
     <div class="wrap">
       <div class="reveal">
         <p class="eyebrow r" data-i18n="peopleEye">Producteurs locaux</p>
@@ -630,7 +636,7 @@ body.paused *,body.paused *::before,body.paused *::after{animation-play-state:pa
   </section>
 
   <!-- 7. faq -->
-  <section class="sec" id="faq-sec" aria-labelledby="faq-h">
+  <section class="sec light" id="faq-sec" aria-labelledby="faq-h">
     <div class="wrap faq-grid">
       <div class="reveal">
         <p class="eyebrow r" data-i18n="faqEye">Questions</p>
@@ -670,7 +676,7 @@ body.paused *,body.paused *::before,body.paused *::after{animation-play-state:pa
   </section>
 
   <!-- 9. visit -->
-  <section class="sec" id="visit" aria-labelledby="visit-h">
+  <section class="sec light" id="visit" aria-labelledby="visit-h">
     <div class="wrap visit">
       <div class="reveal">
         <p class="eyebrow r" data-i18n="visitEye">Nous trouver</p>
